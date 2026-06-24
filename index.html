@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+        }
+
+        input {
+            padding: 10px;
+            width: 100px;
+        }
+
+        button {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        #result {
+            font-size: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Simple Calculator</h2>
+
+<input id="num1" type="number">
+<input id="num2" type="number">
+
+<br>
+
+<button onclick="add()">Add</button>
+
+<p id="result"></p>
+
+<script>
+function add() {
+    let a = document.getElementById("num1").value;
+    let b = document.getElementById("num2").value;
+
+    let sum = Number(a) + Number(b);
+
+    document.getElementById("result").innerText = "Result: " + sum;
+}
+</script>
+
+</body>
+</html>
